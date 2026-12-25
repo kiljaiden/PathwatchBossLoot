@@ -11,6 +11,10 @@ Qué suelta cada jefe, dónde está y qué te falta, desde una ventana o desde e
 > [!NOTE]
 > **[Descargar la versión 1.1.3](https://github.com/kiljaiden/PathwatchBossLoot/releases/latest)**
 
+<p align="center">
+  <img src="captura.png" alt="Pathwatch Boss Loot en el juego" width="900">
+</p>
+
 ## Funciones
 
 ### Diario
