@@ -9,7 +9,7 @@ Qué suelta cada jefe, dónde está y qué te falta, desde una ventana o desde e
 ![versión](https://img.shields.io/badge/versión-1.1.3-blue) ![WoW](https://img.shields.io/badge/WoW-3.3.5a-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
 
 > [!NOTE]
-> Los archivos de descarga se subirán pronto. Esta página ya explica todo lo que ofrece el addon.
+> **[Descargar la versión 1.1.3](https://github.com/kiljaiden/PathwatchBossLoot/releases/latest)**
 
 ## Funciones
 
@@ -47,7 +47,7 @@ Qué suelta cada jefe, dónde está y qué te falta, desde una ventana o desde e
 
 ## Instalación
 
-1. Descarga el archivo cuando esté disponible y descomprímelo.
+1. Descarga el ZIP de la [última versión](https://github.com/kiljaiden/PathwatchBossLoot/releases/latest) y descomprímelo.
 2. Copia estas carpetas en `World of Warcraft/Interface/AddOns`:
    - `PathwatchBossLoot`
    - `PathwatchBossLoot_Datos`

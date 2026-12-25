@@ -1,0 +1,6 @@
+AUTORÍA Y LICENCIA — Pathwatch Boss Loot - Datos
+Paquete preparado por Don Arequipa - Líder de la Comunidad Wargames (2026).
+
+Los datos no son del autor del addon. Proceden de:
+   AzerothCore, GPL-3.0.
+Se distribuyen con esa licencia, que es la que manda en este paquete. Si lo compartes, conserva este aviso.

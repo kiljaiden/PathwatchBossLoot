@@ -1,0 +1,3 @@
+<Bindings>
+  <Binding name="PATHWATCHBL_TOGGLE" header="PATHWATCHBL">PathwatchBossLoot.Window:Toggle()</Binding>
+</Bindings>

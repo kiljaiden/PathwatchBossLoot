@@ -1,0 +1,10 @@
+## Interface: 30300
+## Title: |cff40dcc8Pathwatch|r Boss Loot · Datos
+## Notes-esES: Datos de botín, habilidades y misiones de 82 instancias (AzerothCore 3.3.5, GPL). Se cargan solos cuando hacen falta.
+## Author: Creado por Don Arequipa - Líder de la Comunidad Wargames
+## Version: 1.0.0
+## Dependencies: PathwatchBossLoot
+## LoadOnDemand: 1
+## X-License: GPL-3.0 (datos de AzerothCore)
+
+Datos.lua
