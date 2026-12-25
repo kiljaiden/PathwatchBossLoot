@@ -12,6 +12,7 @@ local Win = {}
 
 -- (1.1.2) letra de todas las ventanas y escala del diario (UI/Letra.lua, botón «Aa»): PathwatchBossLootDB.letra
 local LT = ns.Letra
+LT.hayBarras = true
 LT:Init(function()
   if not B.db then return nil end
   B.db.letra = B.db.letra or {}

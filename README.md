@@ -6,10 +6,10 @@
 
 Qué suelta cada jefe, dónde está y qué te falta, desde una ventana o desde el mapa.
 
-![versión](https://img.shields.io/badge/versión-1.1.3-blue) ![WoW](https://img.shields.io/badge/WoW-3.3.5a-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
+![versión](https://img.shields.io/badge/versión-1.1.4-blue) ![WoW](https://img.shields.io/badge/WoW-3.3.5a-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
 
 > [!NOTE]
-> **[Descargar la versión 1.1.3](https://github.com/kiljaiden/PathwatchBossLoot/releases/latest)**
+> **[Descargar la versión 1.1.4](https://github.com/kiljaiden/PathwatchBossLoot/releases/latest)**
 
 <p align="center">
   <img src="captura.png" alt="Pathwatch Boss Loot en el juego" width="900">

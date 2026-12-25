@@ -4,7 +4,7 @@
 ## Notes: Boss loot journal: skulls on the world map with loot cards, loot window with filters, item tooltips, wishlist with alerts, search, lockouts and 3D boss models.
 ## Notes-esES: Diario de botín de jefes: calaveras en el mapa con su botín, ventana con filtros, «cae de» en los objetos, lista de deseos con avisos, buscador, jefes muertos por bloqueo y modelos 3D.
 ## Notes-esMX: Diario de botín de jefes: calaveras en el mapa con su botín, ventana con filtros, «cae de» en los objetos, lista de deseos con avisos, buscador, jefes muertos por bloqueo y modelos 3D.
-## Version: 1.1.3
+## Version: 1.1.4
 ## X-License: Todos los derechos reservados (ver LICENCIA.txt)
 ## IconTexture: Interface\AddOns\PathwatchBossLoot\Media\Logo
 ## SavedVariables: PathwatchBossLootDB
